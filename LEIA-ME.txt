@@ -1,0 +1,45 @@
+PadLink 1.0.1  |  Windows 10/11 x64 com .NET Framework 4.8
+
+NOVIDADES DA GLIFO WORKS
+Agora a janela é redimensionável e pode ser maximizada.
+O painel, o atalho e a bandeja voltaram a usar o controle verde do PadLink. A abertura mantém a assinatura Glifo Works. Clique ou pressione qualquer tecla para pular. A abertura é omitida com --tray.
+
+BATERIA PS4
+Ao receber um relatório básico por Bluetooth, o app solicita automaticamente os dados completos. O perfil tenta até três vezes enquanto os dados básicos persistirem. A troca de modo pode afetar a leitura de alguns jogos. Se isso ocorrer, feche o aplicativo e reconecte o controle. O nível pode ser fixo ou ausente em modelos genéricos.
+
+INSTALAÇÃO
+Feche a versão anterior, inclusive na bandeja. O instalador por usuário cria um atalho no menu Iniciar. A área de trabalho e a inicialização na bandeja ao entrar no Windows são opções de instalação. Para remover, feche o PadLink e use Aplicativos Instalados no Windows.
+Se preferir a edição portátil, extraia o ZIP completo e mantenha PadLink.exe, SDL2.dll e gamecontrollerdb.txt na mesma pasta. O programa usa Windows Forms e .NET Framework 4.8. Os executáveis não têm assinatura digital.
+
+ILUMINAÇÃO
+Use Definir original para escolher, salvar e aplicar a referência de cada controle neste PC. O PadLink não consegue consultar a cor de fábrica. Restaurar cor recupera a referência. Se ela ainda não existir, o botão pede que você a defina. Escolha a nova cor com os círculos ou Luz RGB. Preto solicita desligar a luz. A cor ativa é salva somente se o driver aceitar o envio.
+O PadLink guarda a preferência no perfil do Windows e a reaplica na abertura e na reconexão. Se você usava a RC2 ou uma versão anterior, escolha a cor uma vez após atualizar. Não é necessário desinstalar antes de atualizar. Desinstalar o PadLink apaga as preferências RGB. Use o mesmo modo de conexão e a mesma porta. Se o Windows trocar a identificação ou houver várias entradas SDL indistinguíveis, talvez seja preciso escolher a cor novamente. O firmware controla a luz quando o programa está fechado.
+O teste de vibração do perfil PS4 nativo usa a mesma cor no início e no fim do pulso. Sem referência, envia apenas o comando do motor. Se o controle genérico não vibrar nesse modo, defina uma cor ou mantenha Shift ao clicar em Testar vibração para usar a SDL. A SDL pode usar a cor padrão do jogador caso não haja uma cor definida.
+
+As opções de cor aparecem nos perfis HID de PS4 compatíveis (054C:05C4 e 054C:09CC) e em entradas com LED ajustável informado pela SDL. O PadLink oculta essas opções nos controles Microsoft Xbox. Trocar o desenho não altera o suporte. Para selecionar entre dispositivos idênticos, use Entrada SDL. Alguns genéricos imitam os IDs do PS4 e podem ignorar os comandos.
+Abra o cartão PS4 pelo painel e clique em Luz RGB. O PadLink envia a cor direto ao dispositivo HID nos perfis PS4 compatíveis. Se o envio falhar, o app tenta a SDL. Para testar a alternativa mesmo após envio aceito, mantenha Shift pressionado ao clicar em Luz RGB e até confirmar a cor. Outros controles e Entrada SDL usam a SDL. F2 no painel informa o último resultado após a atualização. Se a identificação for ambígua, selecione a entrada SDL correta. Preto solicita intensidade zero. O resultado confirma o envio ao driver, sem medir a luz física. A cor pode voltar ao padrão ao desconectar ou sair. Controles com LEDs fixos ou gerenciados pelo próprio firmware podem recusar a mudança. O desenho escolhido na biblioteca não concede suporte RGB. Ao testar, feche outros programas que controlem a luz.
+
+AVISOS
+Use o botão de avisos no painel para ativar ou silenciar as notificações. Clique na mensagem para dispensá-la. O programa lembra a opção de avisos no perfil do Windows. Os avisos incluem detecção inicial, conexão, desconexão e bateria abaixo de 20% no perfil PS4 ou baixa/vazia via XInput, quando disponível. Jogos em tela cheia exclusiva podem ocultar o aviso. Compare a atividade registrada no painel com a mensagem. Se um receptor permanecer detectado pelo Windows, desligar o controle pode não gerar desconexão.
+
+DETECÇÃO
+O painel consulta HID, WinMM e até quatro posições XInput. Ele atualiza a cada 1,5 s e pode perder quedas muito rápidas. Minimizar encerra os testes e mantém o monitor na bandeja. O X encerra o app.
+O perfil é uma sugestão pelo VID/PID ou nome. Adaptadores de PS1/PS2, clones, modos XInput, dispositivos virtuais e dongles podem ocultar ou copiar IDs. Um receptor pode continuar visível depois de desligar o controle. O PadLink não determina autenticidade. Quando vários pares XInput/HID não podem ser associados, o ID fica ausente.
+Os testes integrados diretos atendem XInput, perfis PS4 054C:09CC e 054C:05C4 e, experimentalmente, DualSense e Edge 054C:0CE6 e 054C:0DF2. Touch indica clique. Não inclui bateria PS5, funções Edge exclusivas ou gatilhos adaptativos.
+
+BIBLIOTECA E ENTRADA
+Clique no cartão para testar. Abra o menu do modelo no topo para escolher o desenho ou Automático. A escolha vale durante a sessão para a chave do dispositivo. Um slot reutilizado pode herdar a opção anterior. São esquemas de famílias e gerações. Não mudam o driver, protocolo ou mapeamento de botões.
+Se faltar um controle, pressione F5 no painel. No teste, use Entrada SDL para selecionar uma entrada manualmente. Teste um botão para confirmar o dispositivo antes de vibrar. A lista da SDL pode incluir entradas virtuais ou vários nomes para um controle. O teste via SDL é independente do cartão principal. Volte ao painel para restaurar o modo padrão.
+A SDL2 permite consultar controles DirectInput e outros dispositivos do Windows. O suporte depende do protocolo e do driver. Não há garantia para todos os produtos das marcas indicadas. No modo bruto aparecem até 28 botões numerados, o primeiro direcional e até seis eixos na ordem do driver. A posição dos botões no desenho é ilustrativa. E1/E2 e E3/E4 podem não corresponder aos analógicos. E5/E6 podem não ser gatilhos. Só interprete as métricas se os pares corresponderem aos analógicos.
+
+TESTES
+Drift — Solte ambos os analógicos. Após um segundo, o PadLink mede por cinco segundos a média e o pico da distância ao centro.
+Circularidade — Gire cada analógico pelo limite externo lentamente por duas ou três voltas. O gráfico guarda o maior raio em cada um de 32 setores, após ultrapassar 40% do curso. Ao preencher os 32 setores, mostra a média de |raio máximo − 1| em porcentagem. Curso quadrado, diagonais acima de 100% e voltas incompletas afetam a leitura. Não há um limite universal de defeito. Use Zerar testes antes de repetir.
+Zona morta — Use menos e mais para simular um limite radial de 0 a 50%. Mova a alavanca a partir do centro. Dentro e Fora comparam a posição ao limite escolhido. Não mede a zona morta interna do firmware nem altera jogos ou o Windows.
+Vibração — Envia um pulso de cerca de 0,45 s quando o driver aceita. A confirmação indica envio. Verifique o efeito com a mão. Entradas DirectInput sem suporte a rumble pela SDL podem não vibrar. Não testa resistência adaptativa.
+Esc volta ao painel. Trocar controle limpa as medições. F2 abre o diagnóstico no painel. F4 abre o painel clássico do Windows.
+
+CRÉDITOS
+SDL 2.32.10 x64 distribuída sem alterações. https://www.libsdl.org/release/SDL2-devel-2.32.10-VC.zip
+SDL GameControllerDB, edição reduzida às entradas da plataforma Windows. https://github.com/mdqinc/SDL_GameControllerDB
+Licenças incluídas em LICENSE-SDL2.txt e LICENSE-DB.txt.
